@@ -1,0 +1,1 @@
+![The System resources page: each device card shows rings for its current share of the maximum, and one chart underneath stacks that device's usage, clock and temperature on one set of axes.](preview.svg)

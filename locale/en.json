@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "System resource monitor",
+    "description": "Adds a **System resources** tab to the View row above the transcript, right after Chat and Trajectory. Each device is a card whose **rings** show its current state as the share of that value's maximum — CPU usage, clock and temperature, RAM and swap, per-GPU utilisation, VRAM, core clock, power draw against the power limit, temperature and fan, per-disk read and write speed and busy time, per-interface transmit and receive, per-mount capacity — with the current value and the maximum written under each ring. Below the rings, **one chart per device** stacks that device's whole history on a single set of axes (CPU usage, clock and temperature together; per disk read, write and busy; per GPU utilisation, VRAM, clock, power and temperature), while per-core usage is a row of bars — one bar per core, current value only. Extras: load average, core count, uptime, cache, cumulative transferred bytes, disk temperature and the processes using the most CPU. The Host samples /proc, /sys and nvidia-smi on this machine and answers one owner-authenticated same-origin route for the page; nothing is sent elsewhere. Sampling stops while the tab is closed.",
+    "detail": "docs/DETAIL.md"
+  }
+}

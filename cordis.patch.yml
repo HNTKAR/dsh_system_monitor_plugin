@@ -1,0 +1,27 @@
+- insert:
+    - id: system-monitor-tab
+      name: '@local/system-monitor-tab'
+      config:
+        # Milliseconds between samples. The tab polls on the same beat.
+        sampleIntervalMs: 2000
+        # Samples kept for the charts; 0 hides them. The charts always span 4 minutes, so
+        # keep at least 240000 / sampleIntervalMs of them (150 at the 2 s default).
+        historySize: 150
+        # Sampling stops after this long with no open tab, so an unused monitor is free.
+        # Set 0 to keep sampling always.
+        idleTimeoutMs: 120000
+        # GPU probing. nvidiaSmiPath: '' skips nvidia-smi.
+        gpuEnabled: true
+        nvidiaSmiPath: nvidia-smi
+        amdGpuEnabled: true
+        # Ceiling used for the CPU temperature bar when the sensor publishes no limit.
+        cpuTempMaxC: 100
+        # Processes listed by CPU share; 0 disables that probe.
+        topProcesses: 6
+        # DRAM speed is not readable without root, so state it yourself (0 leaves it unknown):
+        # ramClockMTps: 3200
+        # …or name a command whose output contains the speed, e.g. "3200 MT/s":
+        # ramClockCommand: sudo -n dmidecode -t memory
+        # Interfaces and block devices left out of the tables.
+        # networkExclude: [lo]
+        # diskExclude: [loop, ram, zram, sr, dm-]
