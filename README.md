@@ -7,7 +7,7 @@ System resource rings and per-device history charts in a DSH Conversation view t
 ## What you see
 
 Open the View row above the transcript — the tabs that already carry **Chat** and **Trajectory** — and pick
-**システムリソース / System resources**; it is registered after them (order 20).
+**System resources**; it is registered after them (order 20).
 
 Each device is one card:
 
