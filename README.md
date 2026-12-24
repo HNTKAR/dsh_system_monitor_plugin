@@ -91,9 +91,9 @@ plugin_manager install_bundle /absolute/path/to/system-monitor-tab
 ```
 
 After editing these files, reload the row (`set_plugin` on its entry, or disable then enable it in the Plugin
-Manager). `engines.dsh` in `package.json` pins `^0.2.3-alpha.2`; another DSH version blocks activation until the
-requirement is met or explicitly exempted. `private: true` keeps this out of npm by accident — it is meant to be
-cloned and installed as a bundle.
+Manager). `engines.dsh` in `package.json` requires `>=0.4.0-alpha.1` with no upper bound, so later DSH releases keep
+loading it; a DSH older than that blocks activation until the requirement is met or explicitly exempted.
+`private: true` keeps this out of npm by accident — it is meant to be cloned and installed as a bundle.
 
 ## Limits
 
